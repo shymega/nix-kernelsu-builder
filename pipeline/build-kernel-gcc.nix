@@ -6,6 +6,7 @@
   bison,
   coreutils,
   cpio,
+  dtc,
   elfutils,
   flex,
   gmp,
@@ -66,6 +67,7 @@ stdenv.mkDerivation {
     bison
     coreutils
     cpio
+    dtc
     elfutils
     flex
     gmp
